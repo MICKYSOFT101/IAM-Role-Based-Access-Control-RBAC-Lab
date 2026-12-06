@@ -112,4 +112,4 @@ Active Directory administration · Security groups · RBAC · NTFS and share per
 
 ## Related Projects
 
-This lab continues in my [Hybrid IAM, PIM & Sentinel Identity Monitoring Lab](https://github.com/Tigerlove101/Microsoft-Entra-ID-PIM-PAM-Hands-On-Lab), which adds delegated administration, Entra PIM just-in-time access, MFA, and Sentinel monitoring.
+This lab continues in my [Hybrid IAM, PIM & Sentinel Identity Monitoring Lab](https://github.com/MICKYSOFT101/Microsoft-Entra-ID-PIM-PAM-Hands-On-Lab), which adds delegated administration, Entra PIM just-in-time access, MFA, and Sentinel monitoring.
